@@ -2,3 +2,5 @@
 
 export(DigitalAssetCatelogServer)
 export(DigitalAssetCatelogViewServer)
+export(LPsrcViewServer)
+export(LPsrcViewViewServer)
